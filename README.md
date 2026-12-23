@@ -41,3 +41,9 @@ Add topology screenshots, sanitised configurations and troubleshooting notes aft
 ---
 
 Part of the [Anurag Ponugoti technical portfolio](https://github.com/AnuragPonugoti). Learning materials are AI-assisted; practical results will be recorded only after execution.
+
+## Configuration examples
+- [Router](configs/router-example.txt)
+- [Switch](configs/switch-example.txt)
+
+Draft simulator configurations; not tested. Adapt interface names and validate policy and DHCP behavior before recording results.
