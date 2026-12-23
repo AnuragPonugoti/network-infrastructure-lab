@@ -1,0 +1,19 @@
+! Draft Cisco IOS switch configuration. Adapt interface names to simulator.
+configure terminal
+vlan 10
+ name STAFF
+vlan 20
+ name GUEST
+interface fastEthernet0/1
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+interface fastEthernet0/2
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+interface gigabitEthernet0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20
+end
+! Validate with show vlan brief and show interfaces trunk.
